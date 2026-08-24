@@ -1,0 +1,55 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# Generated logs
+logs/
+
+# Generated postcards
+postcards/
+
+# Database
+database/
+
+# Unused files
+image_gen.py
+old_news_cleaner.py
+openai_compatible_fill_body.py
+test.py
+test_facebook.py
+test_instagram.py
+test_tg.py
+bengalgram_news_card.png
+2bengalgram_news_card.png
+
+# Unused folders
+base_content_posting_scripts/
+raw_scripts/
+
+# Assets (keep logo, ignore other assets)
+assets/*
+!assets/logo.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
